@@ -131,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0031-next-permutation) |
 | [0039-combination-sum](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0039-combination-sum) |
 | [0041-first-missing-positive](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0041-first-missing-positive) |
+| [0046-permutations](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0048-rotate-image) |
 | [0056-merge-intervals](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0056-merge-intervals) |
 | [0074-search-a-2d-matrix](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0074-search-a-2d-matrix) |
@@ -447,6 +448,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0039-combination-sum) |
+| [0046-permutations](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0046-permutations) |
 | [0077-combinations](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0090-subsets-ii) |
