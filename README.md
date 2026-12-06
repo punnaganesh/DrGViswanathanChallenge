@@ -413,6 +413,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0206-reverse-linked-list](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0231-power-of-two) |
 | [2094-finding-3-digit-even-numbers](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/2094-finding-3-digit-even-numbers) |
 | [3483-unique-3-digit-even-numbers](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/3483-unique-3-digit-even-numbers) |
@@ -537,4 +538,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0037-sudoku-solver) |
+## Linked List
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
