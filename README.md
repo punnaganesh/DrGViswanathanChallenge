@@ -158,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0085-maximal-rectangle) |
 | [0088-merge-sorted-array](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0090-subsets-ii) |
 | [0119-pascals-triangle-ii](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0119-pascals-triangle-ii) |
@@ -337,6 +338,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0085-maximal-rectangle) |
 | [0234-palindrome-linked-list](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0503-next-greater-element-ii) |
@@ -423,6 +425,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0048-rotate-image) |
 | [0074-search-a-2d-matrix](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0074-search-a-2d-matrix) |
+| [0085-maximal-rectangle](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0085-maximal-rectangle) |
 | [0240-search-a-2d-matrix-ii](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0240-search-a-2d-matrix-ii) |
 | [0304-range-sum-query-2d-immutable](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0304-range-sum-query-2d-immutable) |
 | [0766-toeplitz-matrix](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0766-toeplitz-matrix) |
@@ -499,6 +502,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0085-maximal-rectangle](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0085-maximal-rectangle) |
 | [0119-pascals-triangle-ii](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0119-pascals-triangle-ii) |
 | [0410-split-array-largest-sum](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0410-split-array-largest-sum) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
@@ -617,6 +621,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0085-maximal-rectangle) |
 | [0496-next-greater-element-i](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0739-daily-temperatures) |
