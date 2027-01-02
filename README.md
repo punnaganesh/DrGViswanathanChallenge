@@ -345,6 +345,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0085-maximal-rectangle) |
 | [0155-min-stack](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0155-min-stack) |
 | [0227-basic-calculator-ii](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0227-basic-calculator-ii) |
+| [0232-implement-queue-using-stacks](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0503-next-greater-element-ii) |
@@ -549,6 +550,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Queue
 |  |
 | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0232-implement-queue-using-stacks) |
 | [0239-sliding-window-maximum](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0239-sliding-window-maximum) |
 | [2073-time-needed-to-buy-tickets](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/2073-time-needed-to-buy-tickets) |
 ## Heap (Priority Queue)
@@ -568,6 +570,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0155-min-stack) |
+| [0232-implement-queue-using-stacks](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0232-implement-queue-using-stacks) |
 | [0303-range-sum-query-immutable](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0303-range-sum-query-immutable) |
 | [0304-range-sum-query-2d-immutable](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0304-range-sum-query-2d-immutable) |
 | [0707-design-linked-list](https://github.com/punnaganesh/DrGViswanathanChallenge/tree/master/0707-design-linked-list) |
